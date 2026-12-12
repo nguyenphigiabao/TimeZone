@@ -23,10 +23,10 @@ If your Markdown viewer does not display the video player, use the link above.
   </tr>
   <tr>
     <td align="center">
-      <img src="./screenshots/world-time.png" width="1290" height="2796">
+      <img src="./screenshots/world-time.png" width="300">
     </td>
     <td align="center">
-      <img src="./screenshots/search.png" width="1290" height="2796">
+      <img src="./screenshots/search.png" width="300">
     </td>
   </tr>
   <tr>
@@ -35,10 +35,10 @@ If your Markdown viewer does not display the video player, use the link above.
   </tr>
   <tr>
     <td align="center">
-      <img src="./screenshots/city-detail.png" width="1290" height="2796">
+      <img src="./screenshots/city-detail.png" width="300">
     </td>
     <td align="center">
-      <img src="./screenshots/world-map.png" width="1290" height="2796">
+      <img src="./screenshots/world-map.png" width="300">
     </td>
   </tr>
   <tr>
@@ -47,10 +47,10 @@ If your Markdown viewer does not display the video player, use the link above.
   </tr>
   <tr>
     <td align="center">
-      <img src="./screenshots/flip-clock.png" width="1290" height="2796">
+      <img src="./screenshots/flip-clock.png" width="300">
     </td>
     <td align="center">
-      <img src="./screenshots/small-screen.png" width="1290" height="2796">
+      <img src="./screenshots/small-screen.png" width="300">
     </td>
   </tr>
 </table>
