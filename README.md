@@ -6,13 +6,9 @@ A minimalist world clock built with React Native, TypeScript, and Expo Router. I
 
 A recording and four screenshots supplied by the project owner showcase the app's interface.
 
-<img src="https://s2.ezgif.com/tmp/ezgif-26b8bcbadc10dbff.gif" controls preload="metadata" width="360">
-  Your Markdown viewer may not support embedded video. Use the link below to open the recording.
-</img>
-
-**[Watch or download the demo video](docs/media/timezone-demo.mp4)**
-
-If your Markdown viewer does not display the video player, use the link above.
+<p align="center">
+  <img src="./demo/timezone-demo.gif" width="600">
+</p>
 
 ## Screenshots
 
