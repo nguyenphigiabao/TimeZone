@@ -22,20 +22,38 @@ If your Markdown viewer does not display the video player, use the link above.
     <th>Search Cities</th>
   </tr>
   <tr>
-    <td><img src="https://i.postimg.cc/85qb7Wc3/1795248733443-846140286607117484-1383753122617253414-b60b61dcc0044304c1f03a5b06b5022d.jpg" alt="World Time showing five saved cities with New York selected" width="300" /></td>
-    <td><img src="https://i.postimg.cc/151HPpLW/1795248733464-846140286607117484-1383753122617253414-54b841df9b175cceebab24c09c71328a.jpg" alt="Search results for Vietnam showing Ho Chi Minh City and Hanoi" width="300" /></td>
+    <td align="center">
+      <img src="./screenshots/world-time.png" width="1290" height="2796">
+    </td>
+    <td align="center">
+      <img src="./screenshots/search.png" width="1290" height="2796">
+    </td>
   </tr>
   <tr>
-    <th>City Detail · 24-hour format</th>
-    <th>City Detail · 12-hour format</th>
+    <th>City Detail</th>
+    <th>World Map</th>
   </tr>
   <tr>
-    <td><img src="https://i.postimg.cc/xCWPXH8w/1795248733478-846140286607117484-1383753122617253414-eae549de5d39eb02f7726bc885efbbac.jpg" alt="Hanoi clock in 24-hour format with rolling seconds and daylight information" width="300" /></td>
-    <td><img src="https://i.postimg.cc/65x0wdDj/1795248733489-846140286607117484-1383753122617253414-feb77e81c34b64f0eb725efb812cd37a.jpg" alt="Hanoi clock in 12-hour format with a PM indicator" width="300" /></td>
+    <td align="center">
+      <img src="./screenshots/city-detail.png" width="1290" height="2796">
+    </td>
+    <td align="center">
+      <img src="./screenshots/world-map.png" width="1290" height="2796">
+    </td>
+  </tr>
+  <tr>
+    <th>Flip Clock</th>
+    <th>Small Screen</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./screenshots/flip-clock.png" width="1290" height="2796">
+    </td>
+    <td align="center">
+      <img src="./screenshots/small-screen.png" width="1290" height="2796">
+    </td>
   </tr>
 </table>
-
-The supplied media is preserved as captured. The World Time and Search Cities screenshots show `UTC 0` labels for multiple cities; these labels are not a reference for the cities' actual UTC offsets.
 
 ## Getting Started
 
